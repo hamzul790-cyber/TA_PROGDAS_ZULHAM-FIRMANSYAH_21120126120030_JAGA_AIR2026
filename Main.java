@@ -1,6 +1,5 @@
-
+// JAGA AIR -Zulham Firmansyah -21120126120030 - Push Via CLI
 package org.example;
-
 import javafx.application.Application;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
